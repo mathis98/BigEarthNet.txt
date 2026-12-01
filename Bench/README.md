@@ -2,7 +2,9 @@
 
 This is the repository for benchmarking a variety of VLMs on the bench part of BigEarthnet.txt.
 
-![Dataset Overview](../dataset.svg "Dataset Overview")
+<p align="center">
+<img src="../dataset.svg" alt="BigEarthNet.txt Overview" width="800">
+</p>
 
 This folder contains the code of InternVL\* an adaptation of InternVL to multispectral input.
 These are all scripts for fine-tuning and evaulating the model on BigEarthNet.txt. The dataset is available at [txt.bigearth.net](https://txt.bigearth.net/).
