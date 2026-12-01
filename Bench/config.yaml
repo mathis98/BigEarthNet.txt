@@ -1,0 +1,3 @@
+paths:
+  metadata_path: BigEarthNet.txt.parquet
+  lmdb_path: BENv2.lmdb
