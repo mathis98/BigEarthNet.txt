@@ -1,6 +1,6 @@
 # InternVL\*
 
-![Dataset Overview](dataset.svg "Dataset Overview")
+![Dataset Overview](../dataset.svg "Dataset Overview")
 
 This folder contains the code of InternVL\* an adaptation of InternVL to multispectral input.
 These are all scripts for fine-tuning and evaulating the model on BigEarthNet.txt. The dataset is available at [txt.bigearth.net](https://txt.bigearth.net/).

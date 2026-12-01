@@ -31,7 +31,7 @@ If you use this work please cite as:
 This repository contains 
 1. The code for generating BigEarthNet.txt based on BigEarthNetV2 data under *Pipeline*
 2. The code for benchmarking models on BigEarthNet.txt under *Bench*
-3. The code for fine-tuning and inference of InternVL\*
+3. The code for fine-tuning and inference of InternVL\* under *InternVL_Star*
 
 See the respective subfolders for setup and usage instructions.
 
