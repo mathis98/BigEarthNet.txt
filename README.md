@@ -1,6 +1,8 @@
 # BigEarthNet.txt: A Large-Scale Multi-Sensor Image-Text Dataset and Benchmark for Earth Observation
 
-![Dataset Overview](dataset.svg "Dataset Overview")
+<p align="center">
+<img src="dataset.svg" alt="BigEarthNet.txt Overview" width="800">
+</p>
 
 This repository contains the code for the paper "BigEarthNet.txt: A Large-Scale Multi-Sensor Image-Text Dataset and Benchmark for Earth Observation", accepted at the IEEE/CVF Winter Conference on Applications of Computer Vision (WACV), Lake Buena Vista, FL, USA, 2027. 
 The work has been done at the [Remote Sensing Image Analysis Group (RSiM)](https://rsim.berlin/) that is part of [BIFOLD](https://bifold.berlin/) at [TU Berlin](https://tu.berlin/) by [Johann-Ludwig Herzog](https://rsim.berlin/team/members/johann-herzog), [Mathis Jürgen Adler](https://rsim.berlin/team/members/mathis-adler), [Leonard Hackel](https://rsim.berlin/team/members/leonard-hackel), [Yan Shu](https://shuyansy.github.io/), [Angelos Zavras](https://orionlab.space.noa.gr/author/angelos-zavras/), [Ioannis Papoutsis](https://orionlab.space.noa.gr/author/ioannis-papoutsis/), [Paolo Rota](https://paolorota.eu/), and [Begüm Demir](https://rsim.berlin/team/members/begum-demir).
