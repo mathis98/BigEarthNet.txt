@@ -2,6 +2,26 @@
 
 This is the repository for benchmarking a variety of VLMs on the bench part of BigEarthnet.txt.
 
+![Dataset Overview](../dataset.svg "Dataset Overview")
+
+This folder contains the code of InternVL\* an adaptation of InternVL to multispectral input.
+These are all scripts for fine-tuning and evaulating the model on BigEarthNet.txt. The dataset is available at [txt.bigearth.net](https://txt.bigearth.net/).
+
+## Citation
+
+If you use this work please cite as:
+
+> J. Herzog, M. Adler, L. Hackel, Y. Shu, A. Zavras, I. Papoutsis, P. Rota, B. Demir, "BigEarthNet.txt: A Large-Scale Multi-Sensor Image-Text Dataset and Benchmark for Earth Observation", Proceedings of the IEEE/CVF Winter Conference on Applications of Computer Vision (WACV), Lake Buena Vista, Florida, USA, 2027.
+
+```bibtex
+@article{Herzog2026BigEarthNetTXT,
+  title={BigEarthNet.txt: A Large-Scale Multi-Sensor Image-Text Dataset and Benchmark for Earth Observation},
+  author={Johann-Ludwig Herzog and Mathis Jürgen Adler and Leonard Hackel and Yan Shu and Angelos Zavras and Ioannis Papoutsis and Paolo Rota and Begüm Demir},
+  journal={Proceedings of the IEEE/CVF Winter Conference on Applications of Computer Vision (WACV)},
+  year={2027},
+}
+```
+
 ## Structure
 
 The respective code for evaluation is in the model subfolder. Please refer to the README.md in the model subfolder for more details on how to run the specific model evaluation.
