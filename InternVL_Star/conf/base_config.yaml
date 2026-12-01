@@ -1,0 +1,34 @@
+trainer:
+  devices: 1
+  accelerator: gpu
+  max_epochs: 1
+  inference_only: false
+  task: "bounding box"
+  subtask: "point"
+
+model:
+  base_model_path: "OpenGVLab/InternVL3-1B"
+  learning_rate: 1e-4
+  # Inference only. null: download the paper's fine-tuned model for trainer.task from Hugging Face.
+  # Otherwise a Hub repo ID, a folder containing a config.json + model.safetensors (e.g. downloaded from huggingface) 
+  # Or a local .ckpt file (e.g. as output from main training loop).
+  checkpoint: null
+
+data:
+  image_lmdb_file: "BigEarthNet-V2.0.lmdb"  # path to the BigEarthNet v2.0 LMDB
+  metadata_file: "BigEarthNet.txt.parquet"  # path to the BigEarthNet.txt annotations
+  total_samples: 10
+  batch_size: 8
+  num_workers: 31
+  output_json_path: "ours_results_bb_point.json"
+
+logging:
+  project: "Geo-VLM"
+  checkpoint_dir: "/scratch/htc/madler/experiments"
+  wandb_dir: "/scratch/htc/madler/experiments${now:%Y-%m-%d}_${now:%H-%M-%S}/wandb"
+
+hydra:
+  run:
+    dir: /scratch/htc/madler/experiments/${now:%Y-%m-%d}_${now:%H-%M-%S}
+  job:
+    chdir: False
