@@ -45,7 +45,7 @@ If you want to use Wandb for logging, log in via CLI and set the project and pat
 ### Data
 
 The code assumes you have `BENv2.lmdb` and `BigEarthNet.txt.parquet` files which are both obtainable according to the [huggingface](https://huggingface.co/datasets/BIFOLD-BigEarthNetv2-0/BigEarthNet.txt).
-Further, if you want to use our pretrained checkpoints, you can download them from [huggingface](https://example.com).
+Further, if you want to use our pretrained checkpoints, you can download them from [huggingface](https://huggingface.co/BIFOLD-BigEarthNetv2-0/InternVL_Star).
 
 Set paths to the lmdb and parquet in `main.py` accordingly.
 
