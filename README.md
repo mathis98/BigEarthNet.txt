@@ -37,6 +37,8 @@ This repository contains
 
 See the respective subfolders for setup and usage instructions.
 
+## Acknowledgement
+This work is supported by the European Research Council Project Agent-BigEarth (No. 101292498) and the European Union Horizon Project PROTEUS (No. 101296397).
 
 ## License
 
