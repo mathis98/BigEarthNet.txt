@@ -1,0 +1,33 @@
+[project]
+name = "bigearthnet.txt_pipeline"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+  "vllm",
+  "torch",
+  "torchvision",
+  "pandas>=2.3.0",
+  "pyarrow>=20.0.0",
+  "bitsandbytes>=0.46.0",
+  "duckdb==1.4.0",
+]
+
+[tool.uv.sources]
+torch = [
+  { index = "pytorch-cuda128" },
+]
+torchvision = [
+  { index = "pytorch-cuda128" },
+]
+
+[[tool.uv.index]]
+name = "pytorch-cuda128"
+url = "https://download.pytorch.org/whl/cu128"
+explicit = true
+
+[tool.uv]
+environments = [
+  "sys_platform == 'linux'",
+]

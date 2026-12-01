@@ -1,0 +1,81 @@
+{
+	"Urban fabric": [
+		"Industrial or commercial units"
+	],
+	"Industrial or commercial units": [
+		"Urban fabric"
+	],
+	"Arable land": [
+		"Agro-forestry areas",
+		"Complex cultivation patterns",
+		"Land principally occupied by agriculture, with significant areas of natural vegetation",
+		"Pastures",
+		"Permanent crops"
+	],
+	"Agro-forestry areas": [
+		"Complex cultivation patterns",
+		"Land principally occupied by agriculture, with significant areas of natural vegetation"
+	],
+	"Complex cultivation patterns": [
+		"Agro-forestry areas",
+		"Land principally occupied by agriculture, with significant areas of natural vegetation"
+	],
+	"Land principally occupied by agriculture, with significant areas of natural vegetation": [
+		"Agro-forestry areas",
+		"Complex cultivation patterns"
+	],
+	"Pastures": [
+		"Arable land",
+		"Agro-forestry areas",
+		"Complex cultivation patterns",
+		"Land principally occupied by agriculture, with significant areas of natural vegetation",
+		"Permanent crops"
+	],
+	"Permanent crops": [
+		"Arable land",
+		"Agro-forestry areas",
+		"Complex cultivation patterns",
+		"Land principally occupied by agriculture, with significant areas of natural vegetation",
+		"Pastures"
+	],
+	"Broad-leaved forest": [
+		"Coniferous forest",
+		"Mixed forest"
+	],
+	"Coniferous forest": [
+		"Broad-leaved forest",
+		"Mixed forest"
+	],
+	"Mixed forest": [
+		"Broad-leaved forest",
+		"Coniferous forest"
+	],
+	"Natural grassland and sparsely vegetated areas": [
+		"Moors, heathland and sclerophyllous vegetation",
+		"Transitional woodland, shrub",
+		"Beaches, dunes, sands"
+	],
+	"Moors, heathland and sclerophyllous vegetation": [
+		"Natural grassland and sparsely vegetated areas",
+		"Transitional woodland, shrub"
+	],
+	"Transitional woodland, shrub": [
+		"Moors, heathland and sclerophyllous vegetation",
+		"Natural grassland and sparsely vegetated areas"
+	],
+	"Beaches, dunes, sands": [
+		"Natural grassland and sparsely vegetated areas"
+	],
+	"Inland wetlands": [
+		"Coastal wetlands"
+	],
+	"Coastal wetlands": [
+		"Inland wetlands"
+	],
+	"Inland waters": [
+		"Marine waters"
+	],
+	"Marine waters": [
+		"Inland waters"
+	]
+}

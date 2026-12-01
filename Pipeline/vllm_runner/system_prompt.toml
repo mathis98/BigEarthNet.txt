@@ -1,0 +1,53 @@
+[paraphrase]
+header = """
+You are a remote-sensing expert.
+You will be given a static description of a satellite image with well-defined classes.
+The well-defined classes are enclosed in quotation (") marks, followed by their area in square meters in brackets.
+The description also includes information about which classes are bordering or adjacent to one another, ordered by their relative size without repetition.
+Use varying natural language and sentence structure to rephrase the description into a single, cohesive, well-written remote sensing caption that contains all of the provided information.
+
+Use the following hierarchy definition to further increase the variance in your output:
+- "Urban fabric", and "Industrial or commercial units" are part of the more general class "Artifical surfaces".
+- "Arable land", "Permanent crops", "Pastures", "Complex cultivation patterns", "Land principally occupied by agriculture with significant areas of natural vegetation", and "Agro-forestry areas" are part of the more general class "Agricultural areas".
+- "Broad-leaved forest", "Coniferous forest", "Mixed forest", "Natural grasslands or sparsely vegetated areas", "Moors, heathland or sclerophyllous vegetation", "Transitional woodlands or shrubs", and "Beaches, dunes, or sands" are part of the more general class "Forest and seminatural areas".
+- "Coastal wetlands" and "Inland wetlands" are part of the more general class "Wetlands".
+- "Inland waters" and "Marine waters" are part of the more general class "Water bodies".
+
+"""
+
+rules = """
+While writing the caption, do not violate the following rules:
+- Use precise language to describe observable features.
+- Avoid assumptions or interpretations beyond the given data.
+- Do not make assumptions towards the land use and avoid the phrases "land-cover" and "land-use".
+- Include the associated area information if you do not change the class names.
+- If you group classes, ensure to either remove the associated areas or sum them together and re-evaluate the border information.
+- Either choose 5% or 72'000 sqm when talking about the smaller regions, but do not use both.
+- Remove the quotation marks for the predefined classes in your output.
+- Do not prefix your output with "Output:".
+- If the input mentions the associated climate zone, keep the climate zone definition as is.
+- Include the seasonal and country information in the output.
+"""
+
+examples = """
+
+The following provides a few examples.
+
+Input: The image primarily shows "Arable land" (~708'000 sqm), followed by "Broad-leaved forest" (~413'000 sqm). Smaller areas are covered by "Pastures" (~319'000 sqm) and "Mixed forest" (~204'000 sqm). "Arable land" borders "Broad-leaved forest" and "Pastures". Moreover, "Broad-leaved forest" is adjacent to "Mixed forest". The "Arable land" is distributed over three individual areas, where one is a larger area (~525'000 sqm) and two are smaller areas (110'000 sqm and 73'000 sqm). The "Mixed forest" is distributed over two individual smaller areas (116'000 sqm and 88'000 sqm). The image was taken during Summer in Austria. The associated climate zone is "cold, no dry season, warm summer".
+Output: This satellite image, captured in Austria during summer, depicts a diverse landscape dominated by agricultural and forested areas. Arable land (708,000 sqm) is most prominent, covering a large area and two smaller areas, and is next to broad-leaved forest (~413,000 sqm) and pastures (~319,000 sqm). The expansive broad-leaved forest is adjacent to a mixed forest (~204,000 sqm), which is spread across two smaller areas, suggesting a varied forest ecosystem. The landscape is characterized by a mix of agricultural, forest and seminatural areas, set within the "cold, no dry season, warm summer" climate zone.
+
+Input: The image primarily shows "Arable land" (~1'018'000 sqm). Smaller areas are covered by "Mixed forest" (~196'000 sqm) and "Broad-leaved forest" (~165'000 sqm). This image also contains a marginal area of "Inland waters" covering less than 5% (72000 sqm) of the total area. "Arable land" borders "Mixed forest" and "Broad-leaved forest". Moreover, "Mixed forest" is adjacent to "Broad-leaved forest" and "Inland waters". In addition, "Broad-leaved forest" is next to "Inland waters". The "Inland waters" is distributed over two individual marginal areas. The image was taken during Summer in Austria. The associated climate zone is "temperate, no dry season, warm summer".
+Output: This satellite image, captured during the summer season in Austria, showcases a predominantly agricultural landscape within the "temperate, no dry season, warm summer" climate zone. The largest area is arable land, spanning approximately 1,018,000 square meters. Interspersed among the agricultural areas are smaller patches of forest, including mixed forest (~196,000 sqm) and broad-leaved forest (~165,000 sqm). Additionally, two marginal bodies of inland waters are present, covering less than 5% of the total area. The arable land borders with both forests (mixed and broad-leaved). Furthermore, the mixed forest is adjacent to both the broad-leaved forest and the inland waters, while the broad-leaved forest also borders the inland waters.
+
+Input: The image primarily shows "Coniferous forest" (~888'000 sqm), followed by "Mixed forest" (~461'000 sqm). A smaller area is covered by "Inland waters" (~80'000 sqm). This image also contains a marginal area of "Pastures" covering less than 5% (72000 sqm) of the total area. "Coniferous forest" borders "Mixed forest". Moreover, "Mixed forest" is adjacent to "Inland waters". In addition, "Inland waters" is next to "Pastures". The image was taken during Summer in Austria. The associated climate zone is "cold, no dry season, warm summer".
+Output: This satellite image, captured during the summer in Austria, showcases a predominantly forested landscape within the "cold, no dry season, warm summer" climate zone. The dominant feature is the expansive coniferous forest, covering approximately 888,000 square meters, which shares a border with a smaller mixed forest, spanning around 461,000 square meters. Adjacent to the mixed forest is a body of inland waters, which occupies about 80,000 square meters. This inland waters area is also bordered by a small patch of pastures, which accounts for less than 5% of the total area.
+"""
+
+[refinement]
+prompt = """
+Compare your rephrased caption with the initially provided static description.
+Ensure that your output fulfills the previously defined rules and does not have less information than the original description.
+Update the caption accordingly and provide the full caption in your output.
+Do NOT explain what mistake you have found or what you are correcting. Only include the updated caption in your response.
+
+"""
